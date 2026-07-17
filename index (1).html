@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Se Restaurer - Trouvez votre repas idéal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <i class="fas fa-utensils"></i>
+                <span>Se Restaurer</span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                <li><a href="#restaurants" class="nav-link">Restaurants</a></li>
+                <li><a href="#cantines" class="nav-link">Cantines</a></li>
+                <li><a href="#apropos" class="nav-link">À propos</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Trouvez votre <span class="highlight">repas idéal</span></h1>
+            <p class="hero-subtitle">Découvrez les meilleures options de restauration à proximité. Restaurants, cantines et snacks pour tous les goûts et tous les budgets.</p>
+            <div class="hero-buttons">
+                <a href="#restaurants" class="btn btn-primary">
+                    <i class="fas fa-search"></i>
+                    Explorer les restaurants
+                </a>
+                <a href="#cantines" class="btn btn-secondary">
+                    <i class="fas fa-wallet"></i>
+                    Options économiques
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">25+</span>
+                    <span class="stat-label">Restaurants</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">10+</span>
+                    <span class="stat-label">Cantines</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">5000+</span>
+                    <span class="stat-label">Repas/jour</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-card">
+                <i class="fas fa-hamburger"></i>
+            </div>
+            <div class="hero-card card-2">
+                <i class="fas fa-pizza-slice"></i>
+            </div>
+            <div class="hero-card card-3">
+                <i class="fas fa-coffee"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Pourquoi nous choisir ?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Proximité</h3>
+                    <p>Tous les établissements sont situés à moins de 10 minutes à pied du campus.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-euro-sign"></i>
+                    </div>
+                    <h3>Prix étudiants</h3>
+                    <p>Des menus spéciaux et des tarifs préférentiels pour les étudiants.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Options saines</h3>
+                    <p>Des choix équilibrés et des options végétariennes disponibles partout.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Horaires flexibles</h3>
+                    <p>Ouvert du matin au soir pour s'adapter à votre emploi du temps.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurants Section -->
+    <section id="restaurants" class="restaurants">
+        <div class="container">
+            <h2 class="section-title">Nos Restaurants</h2>
+            <p class="section-subtitle">Une sélection de restaurants variés pour tous les goûts</p>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="africain">Africain</button>
+                <button class="filter-btn" data-filter="europeen">Européen</button>
+                <button class="filter-btn" data-filter="asiatique">Asiatique</button>
+                <button class="filter-btn" data-filter="fast-food">Fast-Food</button>
+            </div>
+
+            <div class="restaurants-grid">
+                <div class="restaurant-card" data-category="africain">
+                    <div class="restaurant-image">
+                        <div class="restaurant-badge">Populaire</div>
+                        <i class="fas fa-drumstick-bite"></i>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>Le Maquis du Campus</h3>
+                        <div class="restaurant-meta">
+                            <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+                            <span class="price">500 - 1500 FCFA</span>
+                        </div>
+                        <p class="restaurant-desc">Cuisine locale authentique : attiéké, alloco, poulet braisé et poisson grillé.</p>
+                        <div class="restaurant-tags">
+                            <span class="tag">Africain</span>
+                            <span class="tag">Traditionnel</span>
+                        </div>
+                        <div class="restaurant-footer">
+                            <span class="distance"><i class="fas fa-walking"></i> 3 min</span>
+                            <span class="hours"><i class="fas fa-clock"></i> 7h - 22h</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="restaurant-card" data-category="europeen">
+                    <div class="restaurant-image">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>La Boulangerie du Coin</h3>
+                        <div class="restaurant-meta">
+                            <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                            <span class="price">300 - 1200 FCFA</span>
+                        </div>
+                        <p class="restaurant-desc">Sandwichs frais, salades, quiches et pâtisseries maison tous les jours.</p>
+                        <div class="restaurant-tags">
+                            <span class="tag">Européen</span>
+                            <span class="tag">Sandwichs</span>
+                        </div>
+                        <div class="restaurant-footer">
+                            <span class="distance"><i class="fas fa-walking"></i> 5 min</span>
+                            <span class="hours"><i class="fas fa-clock"></i> 6h - 20h</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="restaurant-card" data-category="fast-food">
+                    <div class="restaurant-image">
+                        <div class="restaurant-badge new">Nouveau</div>
+                        <i class="fas fa-hamburger"></i>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>Burger Campus</h3>
+                        <div class="restaurant-meta">
+                            <span class="rating"><i class="fas fa-star"></i> 4.3</span>
+                            <span class="price">800 - 2000 FCFA</span>
+                        </div>
+                        <p class="restaurant-desc">Burgers gourmets, frites maison et milkshakes. Menu étudiant à 1200 FCFA.</p>
+                        <div class="restaurant-tags">
+                            <span class="tag">Fast-Food</span>
+                            <span class="tag">Burgers</span>
+                        </div>
+                        <div class="restaurant-footer">
+                            <span class="distance"><i class="fas fa-walking"></i> 7 min</span>
+                            <span class="hours"><i class="fas fa-clock"></i> 10h - 23h</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="restaurant-card" data-category="asiatique">
+                    <div class="restaurant-image">
+                        <i class="fas fa-bowl-rice"></i>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>Wok & Roll</h3>
+                        <div class="restaurant-meta">
+                            <span class="rating"><i class="fas fa-star"></i> 4.6</span>
+                            <span class="price">700 - 1800 FCFA</span>
+                        </div>
+                        <p class="restaurant-desc">Nouilles sautées, riz cantonais, sushi et plats asiatiques frais.</p>
+                        <div class="restaurant-tags">
+                            <span class="tag">Asiatique</span>
+                            <span class="tag">Wok</span>
+                        </div>
+                        <div class="restaurant-footer">
+                            <span class="distance"><i class="fas fa-walking"></i> 8 min</span>
+                            <span class="hours"><i class="fas fa-clock"></i> 11h - 21h</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="restaurant-card" data-category="africain">
+                    <div class="restaurant-image">
+                        <i class="fas fa-pepper-hot"></i>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>Chez Mama Africa</h3>
+                        <div class="restaurant-meta">
+                            <span class="rating"><i class="fas fa-star"></i> 4.7</span>
+                            <span class="price">400 - 1000 FCFA</span>
+                        </div>
+                        <p class="restaurant-desc">Foufou, sauce graine, kedjenou et autres spécialités ouest-africaines.</p>
+                        <div class="restaurant-tags">
+                            <span class="tag">Africain</span>
+                            <span class="tag">Familial</span>
+                        </div>
+                        <div class="restaurant-footer">
+                            <span class="distance"><i class="fas fa-walking"></i> 4 min</span>
+                            <span class="hours"><i class="fas fa-clock"></i> 8h - 21h</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="restaurant-card" data-category="europeen">
+                    <div class="restaurant-image">
+                        <i class="fas fa-pizza-slice"></i>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>Pizza Campus</h3>
+                        <div class="restaurant-meta">
+                            <span class="rating"><i class="fas fa-star"></i> 4.4</span>
+                            <span class="price">1000 - 2500 FCFA</span>
+                        </div>
+                        <p class="restaurant-desc">Pizzas au feu de bois, pâtes fraîches et tiramisu maison.</p>
+                        <div class="restaurant-tags">
+                            <span class="tag">Européen</span>
+                            <span class="tag">Italien</span>
+                        </div>
+                        <div class="restaurant-footer">
+                            <span class="distance"><i class="fas fa-walking"></i> 6 min</span>
+                            <span class="hours"><i class="fas fa-clock"></i> 11h - 22h</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cantines Section -->
+    <section id="cantines" class="cantines">
+        <div class="container">
+            <h2 class="section-title">Cantines Universitaires</h2>
+            <p class="section-subtitle">Des repas équilibrés et abordables pour tous les étudiants</p>
+
+            <div class="cantines-grid">
+                <div class="cantine-card">
+                    <div class="cantine-header">
+                        <div class="cantine-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div class="cantine-status open">
+                            <i class="fas fa-circle"></i> Ouvert
+                        </div>
+                    </div>
+                    <h3>Cantine Centrale</h3>
+                    <p class="cantine-desc">Le plus grand restaurant universitaire avec 500 places. Menu complet à 500 FCFA.</p>
+                    <div class="cantine-details">
+                        <div class="detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Bâtiment Administratif, RDC</span>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-clock"></i>
+                            <span>11h30 - 14h00 | 18h30 - 20h30</span>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-users"></i>
+                            <span>500 places</span>
+                        </div>
+                    </div>
+                    <div class="menu-preview">
+                        <h4>Menu du jour</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Riz / Attiéké au choix</li>
+                            <li><i class="fas fa-check"></i> Sauce tomate ou arachide</li>
+                            <li><i class="fas fa-check"></i> Viande ou poisson</li>
+                            <li><i class="fas fa-check"></i> Légumes variés</li>
+                            <li><i class="fas fa-check"></i> Eau ou jus</li>
+                        </ul>
+                        <div class="menu-price">500 FCFA</div>
+                    </div>
+                </div>
+
+                <div class="cantine-card">
+                    <div class="cantine-header">
+                        <div class="cantine-icon">
+                            <i class="fas fa-coffee"></i>
+                        </div>
+                        <div class="cantine-status open">
+                            <i class="fas fa-circle"></i> Ouvert
+                        </div>
+                    </div>
+                    <h3>Cafétéria des Sciences</h3>
+                    <p class="cantine-desc">Petite cantine conviviale près de la faculté des sciences. Snacks et repas rapides.</p>
+                    <div class="cantine-details">
+                        <div class="detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Faculté des Sciences, 1er étage</span>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-clock"></i>
+                            <span>7h00 - 18h00</span>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-users"></i>
+                            <span>100 places</span>
+                        </div>
+                    </div>
+                    <div class="menu-preview">
+                        <h4>Spécialités</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Café & Croissant - 300 FCFA</li>
+                            <li><i class="fas fa-check"></i> Sandwich - 400 FCFA</li>
+                            <li><i class="fas fa-check"></i> Plat du jour - 500 FCFA</li>
+                            <li><i class="fas fa-check"></i> Jus frais - 200 FCFA</li>
+                            <li><i class="fas fa-check"></i> Snacks divers</li>
+                        </ul>
+                        <div class="menu-price">À partir de 200 FCFA</div>
+                    </div>
+                </div>
+
+                <div class="cantine-card">
+                    <div class="cantine-header">
+                        <div class="cantine-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="cantine-status closed">
+                            <i class="fas fa-circle"></i> Fermé
+                        </div>
+                    </div>
+                    <h3>Cantine de la Médecine</h3>
+                    <p class="cantine-desc">Cantine réservée aux étudiants en médecine. Repas diététiques et équilibrés.</p>
+                    <div class="cantine-details">
+                        <div class="detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Faculté de Médecine</span>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-clock"></i>
+                            <span>11h30 - 14h00 (Lun-Ven)</span>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-users"></i>
+                            <span>200 places</span>
+                        </div>
+                    </div>
+                    <div class="menu-preview">
+                        <h4>Menu Santé</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Salade composée</li>
+                            <li><i class="fas fa-check"></i> Plat léger protéiné</li>
+                            <li><i class="fas fa-check"></i> Fruit de saison</li>
+                            <li><i class="fas fa-check"></i> Eau minérale</li>
+                        </ul>
+                        <div class="menu-price">600 FCFA</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">À propos de Se Restaurer</h2>
+                    <p>Se Restaurer est un service dédié à la communauté universitaire pour faciliter l'accès à la restauration. Notre mission est de vous guider vers les meilleures options de repas, qu'il s'agisse de cantines universitaires abordables ou de restaurants variés aux alentours du campus.</p>
+                    <p>Nous sélectionnons et vérifions chaque établissement pour garantir la qualité, l'hygiène et la satisfaction de nos étudiants.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Établissements vérifiés</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-sync-alt"></i>
+                            <span>Infos mises à jour régulièrement</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-comments"></i>
+                            <span>Avis et recommandations</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-card">
+                        <i class="fas fa-users"></i>
+                        <span>+10 000</span>
+                        <small>Étudiants servis</small>
+                    </div>
+                    <div class="about-card card-2">
+                        <i class="fas fa-store"></i>
+                        <span>35+</span>
+                        <small>Établissements</small>
+                    </div>
+                    <div class="about-card card-3">
+                        <i class="fas fa-smile"></i>
+                        <span>4.5/5</span>
+                        <small>Satisfaction moyenne</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contactez-nous</h2>
+            <p class="section-subtitle">Une question, une suggestion ou un établissement à ajouter ?</p>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Adresse</h3>
+                        <p>Université de Lomé<br>BP 1515, Lomé, Togo</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p>restauration@univ-lome.tg</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Téléphone</h3>
+                        <p>+228 22 21 00 00</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Horaires</h3>
+                        <p>Lun - Ven : 8h - 17h</p>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="votre@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <select id="subject" required>
+                                <option value="">Choisir un sujet</option>
+                                <option value="suggestion">Suggestion</option>
+                                <option value="ajout">Ajouter un établissement</option>
+                                <option value="probleme">Signaler un problème</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Votre message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i>
+                            Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>Se Restaurer</span>
+                    </a>
+                    <p>Votre guide de restauration universitaire. Trouvez les meilleurs repas à proximité du campus.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#restaurants">Restaurants</a></li>
+                        <li><a href="#cantines">Cantines</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Liens utiles</h4>
+                    <ul>
+                        <li><a href="#">Carte du campus</a></li>
+                        <li><a href="#">Horaires des cours</a></li>
+                        <li><a href="#">Règlement intérieur</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Conditions d'utilisation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Se Restaurer - Université de Lomé. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
